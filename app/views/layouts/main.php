@@ -21,7 +21,8 @@ function url_path($path){
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?= htmlspecialchars($pageTitle ?? 'Web Điện Lạnh') ?></title>
-    <link rel="stylesheet" href="<?= asset('css/app.css') ?>">
+    <link rel="stylesheet" href="<?= BASE_PATH ?>/assets/css/app.css">
+<script src="<?= BASE_PATH ?>/assets/js/app.js"></script>
 </head>
 <body>
     <header class="topbar">

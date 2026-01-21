@@ -1,8 +1,9 @@
 RewriteEngine On
 
-# Nếu file hoặc thư mục tồn tại thì chạy bình thường
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
+# Nếu là file/folder thật (CSS/JS/IMG) thì cho đi thẳng
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
 
-# Tất cả route đẩy về index.php
+# Còn lại đẩy về index.php
 RewriteRule ^ index.php [L]
